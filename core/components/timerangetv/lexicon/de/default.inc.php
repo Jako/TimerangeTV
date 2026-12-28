@@ -7,6 +7,8 @@
  */
 $_lang['timerange'] = 'Zeitraum (von – bis)';
 $_lang['timerangetv'] = 'TimerangeTV';
+$_lang['timerangetv.force_selection'] = 'Auswahl aus Liste erzwingen';
+$_lang['timerangetv.force_selection_desc'] = 'Wenn auf Ja gesetzt, können nur Zeiten aus der Liste eingegeben werden.';
 $_lang['timerangetv.from'] = 'Von';
 $_lang['timerangetv.max_value'] = 'Maximalwert';
 $_lang['timerangetv.max_value_desc'] = 'Der Maximalwert der Zeiteingabe. Der Standardwert ist 23:59.';

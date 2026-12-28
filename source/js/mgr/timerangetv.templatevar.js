@@ -34,20 +34,22 @@ TimerangeTV.combo.TimerangeTV = function (config) {
         layout: 'column',
         autoHeight: true,
         border: false,
-        width: 400,
         items: [{
             xtype: 'panel',
-            columnWidth: .5,
+            columnWidth: 0.5,
             layout: 'form',
             labelAlign: 'top',
             border: false,
+            bodyStyle: 'padding-right: 5px',
             items: [
                 new Ext.form.TimeField({
                     fieldLabel: _('timerangetv.from'),
                     name: 'from' + config.tvId + '[]',
                     id: 'from' + config.tvId,
                     format: config.timeFormat,
+                    anchor: '100%',
                     increment: config.timeIncrement,
+                    forceSelection: config.forceSelection,
                     minValue: config.minValue,
                     maxValue: config.maxValue,
                     enableKeyEvents: true,
@@ -67,17 +69,20 @@ TimerangeTV.combo.TimerangeTV = function (config) {
             ]
         }, {
             xtype: 'panel',
-            columnWidth: .5,
+            columnWidth: 0.5,
             layout: 'form',
             labelAlign: 'top',
             border: false,
+            bodyStyle: 'padding-left: 5px',
             items: [
                 new Ext.form.TimeField({
                     fieldLabel: _('timerangetv.to'),
                     name: 'to' + config.tvId + '[]',
                     id: 'to' + config.tvId,
                     format: config.timeFormat,
+                    anchor: '100%',
                     increment: config.timeIncrement,
+                    forceSelection: config.forceSelection,
                     minValue: config.minValue,
                     maxValue: config.maxValue,
                     enableKeyEvents: true,
@@ -98,6 +103,19 @@ TimerangeTV.combo.TimerangeTV = function (config) {
         }]
     });
     TimerangeTV.combo.TimerangeTV.superclass.constructor.call(this, config);
+
+    // The fields have to be resized, when a hidden tab is shown or the manager width changes
+    var panel = this,
+        lastWidth = 0;
+    if (window.ResizeObserver && this.el) {
+        new ResizeObserver(function () {
+            var width = panel.el.dom ? panel.el.dom.offsetWidth : 0;
+            if (width && width !== lastWidth) {
+                lastWidth = width;
+                panel.doLayout(false, true);
+            }
+        }).observe(this.el.dom);
+    }
 };
 Ext.extend(TimerangeTV.combo.TimerangeTV, MODx.Panel, {
     timerangeOnChange: function () {

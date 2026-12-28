@@ -2,8 +2,24 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.3.0] - 2026-12-28
+
+### Added
+
+- Input option to force the selection of a time from the list
+- Czech, Danish, French, Italian, Portuguese, Russian, Spanish, Swedish and Ukrainian lexicon
+
+### Changed
+
+- Don't expose server paths in the manager page options
+- The time fields use the full width of the template variable
+
+### Fixed
+
+- Fix empty output of TimerangeTV.Renderer for time values
 
 ## [1.2.5] - 2022-06-17
 

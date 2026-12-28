@@ -46,9 +46,24 @@
             html: _('required_desc'),
             cls: 'desc-under'
         }, {
+            xtype: 'combo-boolean',
+            fieldLabel: _('timerangetv.force_selection'),
+            description: MODx.expandHelp ? '' : _('timerangetv.force_selection_desc'),
+            name: 'inopt_forceSelection',
+            hiddenName: 'inopt_forceSelection',
+            id: 'inopt_forceSelection{/literal}{$tv}{literal}',
+            value: params['forceSelection'] === '1' || params['forceSelection'] === 'true',
+            anchor: '100%',
+            listeners: oc
+        }, {
+            xtype: MODx.expandHelp ? 'label' : 'hidden',
+            forId: 'inopt_forceSelection{/literal}{$tv}{literal}',
+            html: _('timerangetv.force_selection_desc'),
+            cls: 'desc-under'
+        }, {
             layout: 'column',
             items: [{
-                columnWidth: .5,
+                columnWidth: 0.5,
                 layout: 'form',
                 labelAlign: 'top',
                 items: [{
@@ -81,7 +96,7 @@
                     cls: 'desc-under'
                 }]
             }, {
-                columnWidth: .5,
+                columnWidth: 0.5,
                 layout: 'form',
                 labelAlign: 'top',
                 items: [{
@@ -122,7 +137,7 @@
                     component.getEl().select('img').on('click', function () {
                         var msg = '<span style="display: inline-block; text-align: center">&copy; 2012-2019 by <a href="https://oostdesign.com/" target="_blank">OostDesign</a><br>' +
                             '<img src="' + TimerangeTV.config.assetsUrl + 'img/treehill-studio.png" srcset="' + TimerangeTV.config.assetsUrl + 'img/treehill-studio@2x.png 2x" alt="Treehill Studio" style="margin-top: 10px"><br>' +
-                            '&copy; 2019-2022 by <a href="https://treehillstudio.com" target="_blank">treehillstudio.com</a></span>';
+                            '&copy; 2019-2026 by <a href="https://treehillstudio.com" target="_blank">treehillstudio.com</a></span>';
                         Ext.Msg.show({
                             title: _('timerangetv') + ' ' + TimerangeTV.config.version,
                             msg: msg,

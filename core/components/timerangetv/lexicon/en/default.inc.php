@@ -7,6 +7,8 @@
  */
 $_lang['timerange'] = 'Time Range (From <> To)';
 $_lang['timerangetv'] = 'TimerangeTV';
+$_lang['timerangetv.force_selection'] = 'Force Selection to List';
+$_lang['timerangetv.force_selection_desc'] = 'If set to Yes, only times from the list can be entered.';
 $_lang['timerangetv.from'] = 'From Time';
 $_lang['timerangetv.max_value'] = 'Maximum Value';
 $_lang['timerangetv.max_value_desc'] = 'The maximum value of the time inputs. Defaults to 23:59.';

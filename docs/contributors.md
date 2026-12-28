@@ -4,3 +4,12 @@ Oost](https://github.com/BertOost) and is maintained and developed further since
 
 Many thanks to all who contributed, whether by creating pull requests,
 submitting bug reports, or donating.
+
+!!! donate "Donate"
+
+    If TimerangeTV is useful for you and you want to support its further development,
+    you can make a donation via:
+
+    [:simple-githubsponsors: GitHub Sponsors](https://github.com/sponsors/Jako){ .md-button }
+    [:simple-opencollective: Open Collective](https://opencollective.com/treehillstudio){ .md-button }
+    [:simple-kofi: Ko-fi](https://ko-fi.com/treehillstudio){ .md-button }

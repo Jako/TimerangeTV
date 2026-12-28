@@ -7,6 +7,8 @@
  */
 $_lang['timerange'] = 'Tijdreeks (van <> tot)';
 $_lang['timerangetv'] = 'TimerangeTV';
+$_lang['timerangetv.force_selection'] = 'Selectie uit lijst afdwingen';
+$_lang['timerangetv.force_selection_desc'] = 'Indien ingesteld op Ja kunnen alleen tijden uit de lijst worden ingevoerd.';
 $_lang['timerangetv.from'] = 'Van tijd';
 $_lang['timerangetv.max_value'] = 'Maximale waarde';
 $_lang['timerangetv.max_value_desc'] = 'De maximale waarde van de tijdinvoer. Standaard ingesteld op 23:59.';

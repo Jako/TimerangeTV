@@ -3,7 +3,7 @@
  * Main Class for TimerangeTV
  *
  * Copyright 2012-2019 by Bert Oost <bert@oostdesign.nl>
- * Copyright 2019-2022 by Thomas Jakobi <office@treehillstudio.com>
+ * Copyright 2019-2026 by Thomas Jakobi <office@treehillstudio.com>
  *
  * @package timerangetv
  * @subpackage classfile

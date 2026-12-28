@@ -49,6 +49,7 @@ class TimerangeInputRender extends modTemplateVarInputRender
 
         // set params
         $params['allowBlank'] = ($params['allowBlank'] === 'false' || $params['allowBlank'] === 0 || $params['allowBlank'] === false) ? 'false' : 'true';
+        $params['forceSelection'] = in_array($params['forceSelection'] ?? false, ['true', '1', 1, true], true) ? 'true' : 'false';
         $this->setPlaceholder('params', $params);
     }
 }

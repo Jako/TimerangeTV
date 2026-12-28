@@ -14,6 +14,7 @@
             minValue: '{$params.minValue|default:'00:00'}',
             maxValue: '{$params.maxValue|default:'23:59'}',
             allowBlank: {$params.allowBlank},
+            forceSelection: {$params.forceSelection},
             timerangeStart: '{$timerange[0]|default}',
             timerangeEnd: '{$timerange[1]|default}',
             renderTo: 'modx-timerange-tv{$tv->id}'{literal}
